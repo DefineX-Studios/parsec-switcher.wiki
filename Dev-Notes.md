@@ -4,5 +4,4 @@ gui architecture
 
 
 Gui walkthrough video (hindi)
-
-[![video](https://img.youtube.com/vi/KIJ4OdpaGpQ/0.jpg)](https://www.youtube.com/watch?v=KIJ4OdpaGpQ)
+[here](https://www.youtube.com/watch?v=KIJ4OdpaGpQ)
