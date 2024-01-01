@@ -1,0 +1,1 @@
+The following diagram represents different features Parsec Account Switcher provides
